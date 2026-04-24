@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Nunito:wght@700;800&display=swap');
+ 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+ 
+body {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+}
+ 
+:root {
+  --money-income: #2ecc71;
+  --money-expense: #e74c3c;
+  --money-fixed: #3498db;
+  --money-variable: #f1c40f;
+  --money-invest: #9b59b6;
+  --money-emergency: #e67e22;
+  --money-bg: #f5f4f0;
+  --money-text: #1a1f3a;
+ 
+  --brand-gold: #E0A800;
+  --brand-gold-light: #ffd84d;
+  --brand-gold-dim: rgba(224, 168, 0, 0.15);
+  --brand-navy: #1a1f3a;
+  --brand-navy-mid: #242b4d;
+  --brand-gray: #8A959E;
+  --brand-surface: #ffffff;
+  --brand-border: rgba(26, 31, 58, 0.12);
+ 
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+ 
+.logo {
+  font-family: 'Nunito', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+ 
+  gap: 0;
+}
+ 
+.logo .primary {
+  color: var(--brand-gold);
+}
+ 
+.logo .secondary {
+  color: rgba(255, 255, 255, 0.55);
+}
